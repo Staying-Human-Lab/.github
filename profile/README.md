@@ -79,7 +79,7 @@ CMB должен помочь человеку самостоятельно пр
 
 Поддержка добровольна. Она не предоставляет особого доступа, привилегий или влияния на исследования.
 
-[Поддержать Staying Human Lab](../DONATE.md)
+[Поддержать Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/DONATE.md#%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-staying-human-lab)
 
 ## Философия
 
