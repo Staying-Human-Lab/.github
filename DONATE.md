@@ -20,9 +20,7 @@ You can support this work with a voluntary contribution. Your support helps pay 
 
 Wallet address:
 
-`bc1qjgenaxqp5x92kqwlwlux5txd9twg0pwh0g86ge`
-
-![Bitcoin Mainnet address QR code](assets/bitcoin-qr.svg)
+`bc1qxguw6ua2v7esdfyn6zxl3y0canetuasggpw5ps`
 
 Send only native BTC through the Bitcoin Mainnet. Do not send tokens or other assets to this address. Check the address and network before you confirm a transfer.
 
@@ -52,9 +50,7 @@ Staying Human Lab - независимая исследовательская и
 
 Адрес кошелька:
 
-`bc1qjgenaxqp5x92kqwlwlux5txd9twg0pwh0g86ge`
-
-![QR-код адреса Bitcoin Mainnet](assets/bitcoin-qr.svg)
+`bc1qxguw6ua2v7esdfyn6zxl3y0canetuasggpw5ps`
 
 Отправляйте только нативный BTC через основную сеть Bitcoin. Не отправляйте на этот адрес токены или другие активы. Перед подтверждением перевода проверьте адрес и сеть.
 
