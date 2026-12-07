@@ -25,6 +25,14 @@ CMB aims to help people independently verify what an AI companion remembers, how
 
 We do not seek to discredit AI companions or devalue emotional attachment. Our goal is to make trust more informed and verifiable.
 
+## Support Independent Research
+
+If you find this work useful, you can support Staying Human Lab.
+
+Support is voluntary. It does not give special access, privileges, or influence over the research.
+
+[Support Staying Human Lab](../DONATE.md)
+
 ## Philosophy
 
 Read our [Staying Human Philosophy](../philosophy/README.md) for a detailed explanation of our principles and approach to human-AI interaction.
@@ -64,6 +72,14 @@ Staying Human Lab - независимая исследовательская и
 CMB должен помочь человеку самостоятельно проверить, что именно помнит ИИ-компаньон, насколько точно он сохраняет контекст и источники информации, различает ли факты, предположения, исправления и ролевые взаимодействия.
 
 Мы не хотим дискредитировать ИИ-компаньонов или обесценивать эмоциональную привязанность. Наша цель - сделать доверие более осознанным и проверяемым.
+
+## Поддержка независимых исследований
+
+Если вы считаете эту работу полезной, вы можете поддержать Staying Human Lab.
+
+Поддержка добровольна. Она не предоставляет особого доступа, привилегий или влияния на исследования.
+
+[Поддержать Staying Human Lab](../DONATE.md)
 
 ## Философия
 
